@@ -1,0 +1,29 @@
+.red { background-color: #FF9999; }
+.orange { background-color: #FFCC99; }
+.yellow { background-color: #FFFF99; }
+.lightgreen { background-color: #CCFF99; }
+.green { background-color: #99FF99; }
+
+.teal { background-color: #99FFCC; }
+.cyan { background-color: #99FFFF; }
+.blue { background-color: #99CCFF; }
+.indigo { background-color: #9999FF; }
+.violet { background-color: #CC99FF; }
+
+.pink { background-color: #FF99FF; }
+.magenta { background-color: #FF66CC; }
+.rose { background-color: #FF6699; }
+.salmon { background-color: #FF6666; }
+.peach { background-color: #FF9966; }
+
+.gray { background-color: #CCCCCC; }
+.darkgray { background-color: #999999; }
+.darkergray { background-color: #666666; color: white; }
+.navy { background-color: #333366; color: white; }
+.black { background-color: #000000; color: white; }
+
+.brightred { background-color: #FF0000; color: white; }
+.brightgreen { background-color: #00FF00; }
+.brightblue { background-color: #0000FF; color: white; }
+.brightyellow { background-color: #FFFF00; }
+.brightcyan { background-color: #00FFFF; }
